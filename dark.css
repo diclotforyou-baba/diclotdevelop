@@ -1,0 +1,196 @@
+
+/* =========================================
+   BAZZIKA MEDIA - GLOBAL THEME SYSTEM
+========================================= */
+
+:root {
+  color-scheme: dark;
+  --page-bg: #101216;
+  --surface-bg: #191d24;
+  --surface-secondary: #222833;
+  --text-main: #f4f5f7;
+  --text-muted: #aeb6c2;
+  --accent: #e99535;
+  --border-color: #343b47;
+  --nav-bg: #090b0f;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #101216;
+  --surface-bg: #191d24;
+  --surface-secondary: #222833;
+  --text-main: #f4f5f7;
+  --text-muted: #aeb6c2;
+  --accent: #e99535;
+  --border-color: #343b47;
+  --nav-bg: #090b0f;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --page-bg: #f4f6f8;
+  --surface-bg: #ffffff;
+  --surface-secondary: #e9edf2;
+  --text-main: #202936;
+  --text-muted: #647184;
+  --accent: #b66b16;
+  --border-color: #dce2e9;
+  --nav-bg: #ffffff;
+}
+
+html[data-theme="ocean"] {
+  color-scheme: dark;
+  --page-bg: #102331;
+  --surface-bg: #183447;
+  --surface-secondary: #20465b;
+  --text-main: #edf7fc;
+  --text-muted: #b6cedc;
+  --accent: #62c5df;
+  --border-color: #31566b;
+  --nav-bg: #0b1b27;
+}
+
+/* GLOBAL PAGE COLORS */
+body {
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  transition: background-color .3s ease, color .3s ease;
+}
+
+/* Existing navigation: add class site-nav to your nav */
+.site-nav {
+  background: var(--nav-bg);
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border-color);
+  transition: background .3s ease;
+}
+
+/* Common website surfaces */
+.theme-surface,
+.card,
+.content-card,
+.section-card {
+  background-color: var(--surface-bg);
+  color: var(--text-main);
+  border-color: var(--border-color);
+  transition: background .3s ease, color .3s ease;
+}
+
+.theme-text-muted {
+  color: var(--text-muted);
+}
+
+.theme-accent {
+  color: var(--accent);
+}
+
+/* NAVIGATION TOOLS */
+.bazzika-nav-tools {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 8px;
+  color: var(--text-main);
+}
+
+.bazzika-time-box,
+.bazzika-theme-box {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.bazzika-time-box {
+  background: var(--surface-bg);
+  border: 1px solid var(--border-color);
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+.time-icon {
+  color: var(--accent);
+  font-size: 19px;
+}
+
+#bazzikaNavClock {
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#bazzikaTimeZone {
+  max-width: 135px;
+  background: var(--surface-secondary);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 7px;
+  border-radius: 7px;
+  outline: none;
+  font-size: 11px;
+}
+
+.theme-label {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  font-weight: 800;
+}
+
+.theme-choice {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  background: transparent;
+  padding: 3px;
+  cursor: pointer;
+  transition: transform .2s, border-color .2s;
+}
+
+.theme-choice:hover {
+  transform: scale(1.12);
+}
+
+.theme-choice.active {
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.theme-dot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.dark-dot {
+  background: linear-gradient(135deg, #090b0f 50%, #e99535 50%);
+}
+
+.light-dot {
+  background: linear-gradient(135deg, #fff 50%, #b66b16 50%);
+}
+
+.ocean-dot {
+  background: linear-gradient(135deg, #102331 50%, #62c5df 50%);
+}
+
+@media (max-width: 700px) {
+  .bazzika-nav-tools {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .bazzika-time-box {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #bazzikaTimeZone {
+    max-width: 115px;
+  }
+}

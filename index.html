@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Kakuma Media Network — community radio and digital media.">
+  <title>BAZZIKA MEDIA | Your Voice, Your Community, Your Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <script defer src="home-enhancements.js"></script>
+</head>
+<body>
+
+  <!-- loading -->
+
+<!-- BAZZIKA MEDIA PROFESSIONAL INTRO -->
+<div id="bazzikaIntro">
+
+  <div class="intro-content">
+   <img
+  src="/pics/logo.jpg"
+  alt="Bazzika Media Logo"
+  class="intro-logo"
+>
+
+    <h1 class="intro-title">BAZZIKA MEDIA</h1>
+
+    <h2 class="intro-tagline">VOICE OF THE VOICELESS</h2>
+
+    <div class="intro-loader">
+      <div class="intro-progress"></div>
+    </div>
+
+    <p class="intro-status">WELCOME TO BAZZIKA MEDIA</p>
+
+    <button id="introPlayButton" type="button">
+      <span>▶</span> TAP TO PLAY VOICE
+    </button>
+  </div>
+<audio id="bazzikaIntroAudio" preload="auto">
+  <source src="assets/voiceless3(1).mp4" type="audio/mp4">
+</audio>
+
+</div>
+
+
+  <!-- end*** -->
+<header class="header">
+
+<!-- BAZZIKA MEDIA LOGO -->
+
+
+<div class="avatar">
+  <img src="/pics/logo.jpg"
+       alt="Bazzika Media Avatar">
+</div>
+
+
+<button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  <nav id="nav">
+    <a href="programmes.html">Programmes</a>
+    <a href="podcast.html">Podcasts</a>
+    <a href="news.html">News</a>
+    <a href="youth-talent.html">Youth & Talent</a>
+    <a href="business.html">Business</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a></nav>
+  <div class="home-tools">
+    <span id="homeClock" aria-live="off">--:--:--</span>
+    <label class="sr-only" for="homeTimezone">Time zone</label>
+    <select id="homeTimezone" aria-label="Choose time zone">
+      <option value="Africa/Nairobi">East Africa (EAT)</option>
+      <option value="UTC">UTC</option><option value="Europe/London">London</option>
+      <option value="America/New_York">New York</option>
+    </select><button id="themeToggle" type="button" aria-label="Toggle dark mode">◐</button></div>
+    <a class="listen-top" href="#live">▶ Listen Live</a>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy"><p class="kicker">KAKUMA · KALOBEYEI · TURKANA · WORLDWIDE</p>
+      <h1>Your Voice,<br>Your Community,<br><em>Your Future.</em></h1>
+      <p>BAZZIKA MEDIA Network is community radio and digital media for Kakuma Refugee Camp, Kalobeyei Settlement and Turkana County. We broadcast the news, music, interviews and ideas that matter to our neighbours — and to listeners around the world.</p>
+      <div class="hero-buttons"><a class="button primary" href="#live">Listen Live <span>↗</span></a><a class="button outline" href="#news">Read the stories</a><button class="button outline" id="readWelcome" type="button">🔊 Hear Bazzika welcome</button></div>
+      <div class="proof"><div><b>Community-owned</b><small>Run by and for residents</small></div><div><b>Youth-led newsroom</b><small>Reporters from the camp</small></div><div><b>24/7 online</b><small>Listen from anywhere</small></div></div>
+    </div>
+    <aside class="live-card" id="live"><div class="live-top"><span><i class="pulse"></i> LIVE FROM THE STUDIO</span><span class="on-air">ON AIR</span></div>
+      <img class="radio-photo" src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=85" alt="Community radio presenter speaking into a studio microphone"><div class="radio-art"><div class="radio-ring">BMN</div><div><small>BAZZIKA MEDIA NETWORK</small><h2>Community<br>Radio</h2><p>LOCAL VOICES. GLOBAL REACH.</p></div></div>
+      <div class="player"><button id="playButton" class="play" aria-label="Play live radio">▶</button><div class="player-info"><b id="playerStatus">Ready to listen</b><small id="playerHint">Live stream player</small></div><span class="equalizer">▂ ▄ ▆ ▄ ▂</span></div>
+      <audio id="radioAudio" preload="none"></audio><p class="stream-note" id="streamNote">Add your internet radio stream URL in <code>script.js</code> to go live.</p>
+    </aside>
+  </section>
+  <section class="ticker"><span>✳ COMMUNITY RADIO</span><span>NEWS THAT MATTERS</span><span>✳ LOCAL VOICES</span><span>MUSIC · CULTURE · IDEAS</span><span>✳ KAKUMA TO THE WORLD</span></section>
+
+  <section class="section newsroom" id="news">
+    <div class="section-head"><div><p class="kicker">THE NEWSROOM</p><h2>Latest news and<br><em>community stories.</em></h2><p>Reporting from Kakuma, Kalobeyei and Turkana — education, youth, business, culture and the environment.</p></div><a class="under-link" href="#all-stories">View all ↗</a></div>
+    <div class="news-grid" id="all-stories">
+      <article class="news-card big"><div class="news-image image-library">
+        <img src="/pics/congo.jpg" alt="Community settlement in Kakuma">
+        <span>EDUCATION & OPPORTUNITIES</span>
+        <b>01</b></div><div class="news-text"><small>BAZZIKA MEDIA NEWSROOM · 18 DEC 2026</small>
+          <h3>Kakuma's new community library opens its doors to 400 learners</h3>
+          <p>A youth-led library in Kakuma 3 is giving students a quiet place to study after school, with evening classes for adults returning to education.</p><a href="#contact">Read story ↗</a></div></article>
+      <article class="news-card"><div class="news-image image-business">
+        <img src="/pics/community.jpg" alt="Woman working in a tailoring enterprise">
+        <span>ENTREPRENEURSHIP</span><b>02</b></div><div class="news-text">
+          <small>BAZZIKA MEDIA NEWSROOM · 14 DEC 2026</small><h3>From market stall to shopfront: how Halima grew her tailoring business</h3><p>She started with one sewing machine borrowed from a neighbour. Today she employs young tailors and trains apprentices.</p><a href="#contact">Read story ↗</a></div></article>
+      <article class="news-card"><div class="news-image image-culture">
+        <img src="/pics/bb.jpg" alt="Young performer singing on stage">
+        <span>CULTURE & EVENTS</span><b>03</b></div><div class="news-text"><small>BAZZIKA MEDIA NEWSROOM · 9 DEC 2026</small>
+          <h3>Youth drama troupe takes Turkana stories to the national stage</h3>
+          <p>A local theatre group shares original stories about water, family and belonging.</p>
+          <a href="/podcast.html">Read story ↗</a></div></article>
+        </div>
+        <article class="news-card"><div class="news-image image-voices">
+          <img src="/pics/ceeeec82-266d-4684-baee-871eaf1f3aac.jpg" alt="">
+          <span>REFUGEE VOICES</span><b>04</b></div>
+          <div class="news-text"><small>BAZZIKA MEDIA NEWSROOM · 3 DEC 2026</small>
+            <h3 style="color: darkgoldenrod;">Refugee journalists on why local voices still lead the story</h3>
+            <h4 style="color: rgb(63, 56, 102);">Community reporters discuss how local media changes what gets covered — and who gets to speak.</h4>
+            <a href="/podcast.html" style="color: rgb(10, 11, 70);">Read story ↗</a></div>
+          </article>
+  </section>
+
+  <section class="section programmes" id="programmes">
+    <div class="section-head">
+      <div><p class="kicker">ON AIR</p>
+        <h2 style="color: darkgoldenrod;">Featured radio <em>programmes.</em></h2><p>Nine programme strands covering mornings, youth, education, community debate, music, culture, entrepreneurship and women's voices.</p></div><a class="under-link" href="#schedule">See full schedule ↗</a></div>
+    <div class="programme-grid">
+      <article>
+        <span class="program-icon">☀</span><small>MORNING SHOWS</small>
+        <h3 style="color: darkgoldenrod;">Kakuma Sunrise</h3><p>News, weather and the voices setting the tone for the day across the camp.</p>
+        <img src="/pics/4f4c3a8c-53ed-4e74-87dd-8710dff2e852.jpg" alt="">
+        <footer>Amina Wanjiru <b>MON–FRI · 06:00–09:00</b></footer>
+      </article>
+      <article><span class="program-icon">♡</span><small>WOMEN EMPOWERMENT</small>
+        <h3 style="color: darkgoldenrod;">Mama Voices</h3>
+        <p>Women leading households, businesses and conversations.</p>
+        <img src="/pics/d841f69a-113b-40ac-8578-19a5292b36cd.jpg" alt="">
+        <footer>Joyce Akech <b>SUN · 10:00–11:30</b></footer>
+      </article>
+      <article>
+        <span class="program-icon">✎</span><small>EDUCATIONAL PROGRAMMES</small>
+        <h3 style="color: darkgoldenrod;">Learning Together</h3>
+        <p>Lessons, scholarships and study support for learners of every age.</p>
+        <img src="/pics/fatuma.jpg" alt="">
+        <footer>Grace Nakiru <b>TUE & THU · 15:00–16:00</b></footer></article>
+      <article>
+        <span class="program-icon">♫</span><small>YOUTH PROGRAMMES</small>
+        <h3 style="color: darkgoldenrod;">Youth Frequency</h3>
+        <p>Music, football talk and honest conversation by young people.</p>
+        <img src="/pics/431e3fa7-bf0e-4708-a469-6e872eaa0989.jpg" alt="">
+        <footer>Deng Mabior <b>SAT · 16:00–18:00</b></footer>
+      </article>
+      <article><span class="program-icon">↗</span><small>ENTREPRENEURSHIP</small>
+        <h3 style="color: darkgoldenrod;">Business Hour</h3><p>Practical advice for traders, start-ups and small businesses.</p>
+        <img src="/pics/f9a40d79-d0e4-45d1-81fe-67117a68b773.jpg" alt="">
+        <footer>Fatuma Adan <b>FRI · 18:00–19:00</b></footer></article>
+      <article><span class="program-icon">✳</span><small>CULTURAL PROGRAMMES</small>
+        <h3 style="color: darkgoldenrod;">Heritage Hour</h3><p>Language, poetry, storytelling and traditions carried across borders.</p>
+        <img src="/pics/d841f69a-113b-40ac-8578-19a5292b36cd.jpg" alt="">
+        <footer>Amina Wanjiru <b>SUN · 18:00–19:00</b></footer></article>
+    </div>
+    <div class="schedule" id="schedule"><b>Weekly programme schedule</b><span>Monday – Sunday</span>
+      <a href="/contact.html">Request the full schedule ↗</a>
+    </div>
+  </section>
+
+  <section class="section listen-back" id="podcasts"><div class="section-head"><div><p class="kicker">LISTEN BACK</p><h2 style="color: darkgoldenrod;">Popular <em>podcasts.</em></h2></div><a class="under-link" href="#contact">All episodes ↗</a></div>
+    <div class="audio-grid"><article><div class="pod-art art-one">
+      <img src="/pics/a8e2d0c4-2284-41a8-a1b5-d571709368ba.jpg" alt="Podcast studio microphone">THE<br>JOURNEY<span>BM PODCAST</span></div>
+      <div><small>PODCAST · 24 MIN</small><h3 style="color: darkgoldenrod;">Leaving the camp, coming home</h3>
+        <p>BAZZIKA Media Newsroom</p>
+
+        <a href="/contact.html">Listen to episode ↗</a></div>
+      </article><article><div class="pod-art art-two">WATER<br>& WORK<span>BM PODCAST</span></div>
+        <div><small>PODCAST · 31 MIN</small>
+          <h3 style="color: darkgoldenrod;">Water, work and the next season</h3><p>Peter Lokwang</p>
+          <a href="/contact.html" style="color: rgb(11, 9, 110);">Listen to episode ↗</a></div></article>
+    </div>
+  </section>
+
+  <!-- interview section ****************************** -->
+  <section class="interviews">
+    <div class="section-head">
+      <div><p class="kicker">CONVERSATIONS</p><h2 style="color: darkgoldenrod;">Latest <em>interviews.</em></h2></div>
+      <a class="under-link" href="https://youtu.be/Az7FrX_meN8?si=gA-yhlnTo_erctaG"  style="color: darkblue;">All interviews ↗</a></div>
+      <div class="interview-row">
+       <div class="avatar">
+  <img src="/pics/youth.jpg"
+       alt="Bazzika Media Avatar">
+       </a></div>
+       <div><small>INTERVIEW · 18 MIN</small>
+        <h2 style="color: darkgoldenrod;">The microphone is ours</h2>
+        <h3 style="color: darkgoldenrod;">Deng Mabior</h3></div>
+      <a href="https://youtu.be/Az7FrX_meN8?si=gA-yhlnTo_erctaG" style="color: rgb(8, 8, 8);" >Listen ↗</a></div>
+</div>
+      
+      <div class="interview-row">
+      <div><small>INTERVIEW · 27 MIN</small>
+        <div class="avatar">
+  <img src="/pics/vv.jpg"
+       alt="Bazzika Media Avatar">
+</div>
+        <h2 style="color: darkgoldenrod;">Ten thousand shillings and an idea</h2>
+        <h3 style="color: darkgoldenrod;">Fatuma Adan</h3></div>
+      <a href="https://youtu.be/XYZ123?si=ABC456"  style="color: darkblue;">Listen ↗</a></div>
+    </section>
+    <!-- end of interview section *******************************-->
+
+<!-- talent section ******************************* -->
+  <section class="talent-section" id="talent">
+    <div class="talent-intro">
+      <img class="community-photo" src="/pics/SS.jpg" alt="Young people standing together in their community"><p class="kicker">YOUTH & TALENT</p><h2>The next generation,<br><em>on the record.</em></h2><p>Music, drama, modelling, dance, photography and creative arts from young people in Kakuma and Kalobeyei.</p><a class="button light" href="#contact">Submit your talent ↗</a></div>
+    <div class="talent-grid">
+      <article><span>♫</span>
+        <small>MUSIC</small>
+        <h3>Nyakim Chol</h3>
+        <div class="avatar">
+  <img src="/pics/congo.jpg"
+       alt="Bazzika Media Avatar">
+</div>
+        <p>Songwriter blending Dinka melodies with Afrobeats.</p>
+      </article>
+      <article>
+        <span>✧</span>
+        <small>ACTING & DRAMA</small>
+        <h3>Kakuma Youth Theatre</h3>
+          <div class="avatar">
+  <img src="/pics/LL.jpg"
+       alt="Bazzika Media Avatar">
+</div>
+        <p>Original plays about water, family and belonging.</p>
+      </article>
+      <article>
+        <span>◎</span>
+        <small>PHOTOGRAPHY</small>
+        <h3>Samuel Otieno</h3>
+          <div class="avatar">
+  <img src="/pics/radio.jpg"
+       alt="Bazzika Media Avatar">
+</div>
+        <p>Documents everyday life in Kalobeyei.</p>
+      </article>
+    </div>
+  </section>
+<!-- end talent section ********************************* -->
+
+
+<!-- bussiness section *********************** -->
+  <section class="section business-section" id="business">
+    <div>
+      <p class="kicker">LOCAL ENTERPRISE</p>
+      <h2>Ideas that build<br><em>opportunity.</em></h2>
+      <p>Business stories, practical knowledge and a platform for local entrepreneurs, traders and creators.</p>
+      <a class="button primary" href="/contact.html">Feature a business ↗</a>
+    </div>
+    <div class="business-note">
+      <span>BM BUSINESS DESK</span>
+      <b>LOCAL<br>BUSINESS.<br><em>BIG IDEAS.</em></b>
+      <small>SPOTLIGHTING COMMUNITY ENTERPRISE</small>
+    </div>
+  </section>
+<!-- end bussiness section ******************************* -->
+
+
+<!-- announcement section -->
+  <section class="announcements">
+    <div class="section-head">
+      <div>
+        <p class="kicker">NOTICEBOARD</p>
+        <h2 style="color: darkgoldenrod;">Community <em>announcements.</em></h2>
+      </div>
+    </div>
+    <div class="announcement-list">
+      <article>
+        <time>20 DEC 2026</time>
+        <div>
+          <h1 style="color: darkgoldenrod;">TRAINING OPPORTUNITY</h1>
+          <h2 style="color: darkgoldenrod;">Community radio training applications open</h2>
+          <h3 style="color: darkgoldenrod;">A six-week introductory course in radio production for
+             residents of Kakuma and Kalobeyei. No experience needed.</h3>
+        </div>
+        <a href="/contact.html" style="color: rgb(2, 23, 116);">Enquire ↗</a>
+      </article>
+      <article>
+        <time>19 DEC 2026</time>
+        <div>
+          <h1 style="color: darkgoldenrod;">PROGRAMME UPDATE</h1>
+          <h2 style="color: darkgoldenrod;">Schedule change over the holidays</h2>
+          <h3 style="color: darkgoldenrod;">Some evening programmes move to 20:00 between 24 December and 2 January. The live stream runs as normal.</h3>
+        </div>
+        <a href="/contact.html" style="color: rgb(6, 21, 102);">Details ↗</a>
+      </article>
+    </div>
+  </section>
+<!-- end announcement section -->
+
+
+<!-- newsletter section -->
+  <section class="home-calendar-section"><div class="home-calendar-card">
+    <div><p class="kicker">BAZZIKA TIME & DATE</p>
+      <h2 style="color: darkgoldenrod;">Stay on <em>schedule.</em></h2><p id="homeDateLong">Today's date</p>
+      <p class="home-time-display" id="homeCalendarClock">--:--:--</p>
+      
+    <label for="homeCalendarZone">Display time zone</label>
+    <select id="homeCalendarZone"><option value="Africa/Nairobi">East Africa Time · Kenya</option>
+      <option value="UTC">Coordinated Universal Time</option>
+      <option value="Europe/London">London</option><option value="America/New_York">New York</option></select></div>
+      <div class="home-mini-calendar"><div class="home-cal-heading">
+        <button type="button" id="homePrevMonth">‹</button><strong id="homeMonthLabel">Calendar</strong>
+        <button type="button" id="homeNextMonth">›</button></div>
+        <div class="home-cal-grid" id="homeCalendarDays"></div></div></div>
+        <div class="home-display-controls">
+          <div><b>Display appearance</b><small>Choose a comfortable viewing mode.</small></div>
+          <button id="lightMode" type="button">☀ Light</button>
+          <button id="darkMode" type="button">☾ Dark</button>
+          <label for="brightnessControl">Brightness <input id="brightnessControl" type="range" min="70" max="115" value="100">
+          </label>
+        </div>
+      </section>
+  <section class="newsletter">
+    <div>
+      <p class="kicker">THE WEEKLY BULLETIN</p>
+      <h2>Community news,<br><em>straight to your inbox.</em></h2>
+      <p>One email a week: the stories, opportunities and programme highlights from Kakuma, Kalobeyei and Turkana. No spam.</p>
+    </div>
+    <form id="newsletterForm">
+      <label for="email">Your email address</label>
+      <div class="email-row">
+        <input id="email" type="email" placeholder="Bazzikamedia0449@gmail.com" required>
+        <button class="button primary">Subscribe ↗</button>
+      </div>
+      <small id="newsletterNote">You can unsubscribe any time.</small>
+    </form>
+  </section>
+  <!-- end newsletter section -->
+
+</main>
+<footer id="about"><div class="footer-main">
+  <div class="footer-brand">
+    <div class="avatar">
+  <img src="/pics/logo.jpg"
+       alt="Bazzika Media Avatar">
+</div>
+ 
+    <b>BAZZIKA MEDIA</b>
+    <small>NETWORK</small></span></a>
+    <p>Community radio and digital media broadcasting from Kakuma Refugee
+       Camp and Kalobeyei Settlement sharing the stories, music and ideas 
+       of Turkana County with the world.</p></div><div><b>Listen</b>
+        <a href="index.html#live">Live Radio</a>
+        <a href="/programmes.html">Programmes</a>
+        <a href="/podcasts.html">Podcasts & Interviews</a></div><div><b>Stories</b>
+          <a href="news.html">News & Community</a>
+          <a href="youth-talent.html">Youth & Talent</a>
+          <a href="business.html">Business</a></div>
+          <div id="contact"><b>Network</b>
+            <a href="about.html">About Us</a>
+            <a href="mailto:Bazzikamedia0449@gmail.com">Contact</a>
+            <a href="mailto:Bazzikamedia0449@gmail.com">Submit Your Story</a>
+            <small>Kakuma Refugee Camp,<br>Turkana County, Kenya</small></div>
+          </div><div class="footer-bottom"><span>© <span id="year">
+
+          </span> Bazzika Media Network</span><span>Your Voice · Your Community · Your Future</span>
+          <a href="/admin.html">Admin</a><a href="#home">Back to top ↑</a></div></footer>
+</body></html>
